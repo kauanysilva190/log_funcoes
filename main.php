@@ -14,6 +14,10 @@ function dividir($a, $b)
     return $a / $b;
 }
 
+function multiplicação($a, $b)
+{
+    return $a * $b;
+}
 // comit v2
 // Criar função dividir (v4) e multiplicar 
 
