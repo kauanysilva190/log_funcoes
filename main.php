@@ -1,7 +1,18 @@
 <?php
 
-// funções em php
-echo "Na aula do dia 23/04/2026 eu aprendi a mexer no GitHub/Git e desenvolver funções no PHP! =D";
+function Somar($a, $b, $c,)
+ {
+return ($a + $b + $c);
+}
+
+function subtrair($a, $b){
+return $a - $b; 
+}
+// comit v2
+// Criar função dividir (v4) e multiplicar (v5)
+
+echo "resultado: ", Subtrair(10, 5);
+
 
 ?>
 
